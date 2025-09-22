@@ -1,10 +1,10 @@
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
-import Toaster from "sonner";
+import {Toaster} from "sonner";
 import Dashboard from './pages/Dashboard.jsx';
 import Login from './pages/Login';
 import Tasks from './pages/Tasks.jsx';
 import Users from './pages/Users.jsx';
-import Bin from './pages/Bin.jsx';
+import {Bin} from './pages/Bin.jsx';
 import TaskDetails from './pages/TaskDetails.jsx';
 
 function Layout(){
